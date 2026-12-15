@@ -1,0 +1,9 @@
+*.tmp
+*.log
+~$*
+.DS_Store
+Thumbs.db
+# Avoid committing raw data unless redistribution is permitted.
+data/*.csv
+data/*.xls
+data/*.xlsx

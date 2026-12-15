@@ -8,7 +8,7 @@ A portfolio project analysing historical, anonymised credit-card customer data t
 - **Records analysed:** 30,000
 - **Tools:** Excel, PostgreSQL, Power BI
 - **Target field:** `default_payment_next_month`
-- **Dashboard file:** [`power_bi/Credit_Risk_Analysis_BI_Dashboard.pbix`](power_bi/Credit_Risk_Analysis_BI_Dashboard.pbix) (open in Power BI Desktop)
+- **Dashboard file:** [`Credit_Risk_Analysis_BI_Dashboard.pbix`](Credit_Risk_Analysis_BI_Dashboard.pbix) (open in Power BI Desktop)
 - **Quick preview:** download [`docs/dashboard_preview.html`](docs/dashboard_preview.html) and open it in any browser
 
 > **Important:** This is an educational portfolio analysis of a public historical dataset. It is not live banking data, a real bank engagement, or a production credit-scoring model.

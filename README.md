@@ -3,7 +3,7 @@
 A portfolio project analysing historical, anonymised credit-card customer data to understand repayment behaviour and next-month default patterns.
 
 ## Project overview
-
+![Dashboard](docs/dashboard.png)
 - **Dataset:** UCI Default of Credit Card Clients
 - **Records analysed:** 30,000
 - **Tools:** Excel, PostgreSQL, Power BI
